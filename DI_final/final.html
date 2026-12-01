@@ -247,63 +247,63 @@
   <div>
     <section id="b1"  >
       <h1>Bloco 0.</h1>
-      <textarea rows="16" cols="33" minlength="20"></textarea>
+      <textarea id="0b" rows="16" cols="33" minlength="20"></textarea>
     </section>
   </div>
   <div>
     <section id="b2"  >
       <h2  >Bloco 1.</h2>
-      <textarea rows="16" cols="33" minlength="20"></textarea>
+      <textarea id="1b" rows="16" cols="33" minlength="20"></textarea>
     </section>
   </div>
   <div>
     <section id="b3"  >
      <h1  >Bloco 2.</h1>
-      <textarea rows="16" cols="33" minlength="20"></textarea>
+      <textarea id="2b" rows="16" cols="33" minlength="20"></textarea>
     </section>
   </div>
   <div>
     <section id="b4"  >
       <h2  >Bloco 3.</h2>
-      <textarea rows="16" cols="33" minlength="20"></textarea>
+      <textarea id="3b" rows="16" cols="33" minlength="20"></textarea>
     </section>
   </div>
 
   <div>
     <section id="b5"  >
       <h1  >Bloco 4.</h1>
-      <textarea rows="16" cols="33" minlength="20"></textarea>
+      <textarea id="4b" rows="16" cols="33" minlength="20"></textarea>
     </section>
   </div>
 
   <div>
     <section id="b6"  >
       <h2  >Bloco 5.</h2>
-      <textarea rows="16" cols="33" minlength="20"></textarea>
+      <textarea id="5b" rows="16" cols="33" minlength="20"></textarea>
     </section>
   </div>
   <div>
     <section id="b7"  >
       <h1>Bloco 6.</h1>
-      <textarea rows="16" cols="33" minlength="20"></textarea>
+      <textarea id="6b" rows="16" cols="33" minlength="20"></textarea>
     </section>
   </div>
     <div>
     <section id="b8"  >
       <h2>Bloco 7.</h2>
-      <textarea rows="16" cols="33" minlength="20"></textarea>
+      <textarea id="7b" rows="16" cols="33" minlength="20"></textarea>
     </section>
   </div>
     <div>
     <section id="b9"  >
       <h1>Bloco 8.</h1>
-      <textarea rows="16" cols="33" minlength="20"></textarea>
+      <textarea id="8b" rows="16" cols="33" minlength="20"></textarea>
     </section>
   </div>
     <div>
     <section id="b10"  >
       <h2>Bloco 9.</h2>
-      <textarea rows="16" cols="33" minlength="20"></textarea>
+      <textarea id="9b" rows="16" cols="33" minlength="20"></textarea>
     </section>
   </div>
     <div>
@@ -318,4 +318,64 @@
   </div>
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
   <script src="fundo_tamanho_pesquisa-cards.js"></script>
+  <script>
+    document.getElementById('0b').addEventListener('input', function() {
+      localStorage.setItem('0b', this.value);
+    });
+    document.getElementById('0b').value = localStorage.getItem('0b');
+  </script>
+  <script>
+    document.getElementById('1b').addEventListener('input', function() {
+      localStorage.setItem('1b', this.value);
+    });
+    document.getElementById('1b').value = localStorage.getItem('1b');
+  </script>
+  <script>
+    document.getElementById('2b').addEventListener('input', function() {
+      localStorage.setItem('2b', this.value);
+    });
+    document.getElementById('2b').value = localStorage.getItem('2b');
+  </script>
+  <script>
+    document.getElementById('3b').addEventListener('input', function() {
+      localStorage.setItem('3b', this.value);
+    });
+    document.getElementById('3b').value = localStorage.getItem('3b');
+  </script>
+  <script>
+    document.getElementById('4b').addEventListener('input', function() {
+      localStorage.setItem('4b', this.value);
+    });
+    document.getElementById('4b').value = localStorage.getItem('4b');
+  </script>
+  <script>
+    document.getElementById('5b').addEventListener('input', function() {
+      localStorage.setItem('5b', this.value);
+    });
+    document.getElementById('5b').value = localStorage.getItem('5b');
+  </script>
+  <script>
+    document.getElementById('6b').addEventListener('input', function() {
+      localStorage.setItem('6b', this.value);
+    });
+    document.getElementById('6b').value = localStorage.getItem('6b');
+  </script>
+  <script>
+    document.getElementById('7b').addEventListener('input', function() {
+      localStorage.setItem('7b', this.value);
+    });
+    document.getElementById('7b').value = localStorage.getItem('7b');
+  </script>
+  <script>
+    document.getElementById('8b').addEventListener('input', function() {
+      localStorage.setItem('8b', this.value);
+    });
+    document.getElementById('8b').value = localStorage.getItem('8b');
+  </script>
+  <script>
+    document.getElementById('9b').addEventListener('input', function() {
+      localStorage.setItem('9b', this.value);
+    });
+    document.getElementById('9b').value = localStorage.getItem('9b');
+  </script>
 </body>
