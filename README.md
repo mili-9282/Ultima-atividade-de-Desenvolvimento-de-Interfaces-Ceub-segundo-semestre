@@ -31,4 +31,6 @@
 
 •	Escrevi esta sumarização.
 
+• Adicionei persistência de dados às tags textarea por meio de scripts que se relacionam a cada bloco por meio de ids distintas.
+
 •	Lancei tudo no Github.
