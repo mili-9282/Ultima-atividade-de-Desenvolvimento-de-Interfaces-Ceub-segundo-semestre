@@ -1,36 +1,23 @@
-# Última atividade de Desenvolvimento de Interfaces Ceub segundo semestre
-## Sumarização do projeto (explicação passo a passo de como o site foi feito) : 
+# Bloco de Notas BR — Atividade Final de Desenvolvimento de Interfaces (CEUB - 2º Semestre)
 
-•	Primeiramente, para construir o site Bloco de Notas BR eu precisaria de 3 arquivos, 2 html, site e login, e um javascript para integração de certas funcionalidades. 
+## Sumarização do Projeto
 
-•	A estrutura do site era longa, então fixei uma navbar no topo do site para servir de atalho para as diferentes seções da interface com o uso das tags a e section.
+Explicação passo a passo de como o site foi desenvolvido:
 
-•	Após isso, nomeei as seções usando as tags de título e sub-título para customizá-las com as cores do Brasil. 
-
-•	Conectei os arquivos html com o javascript para criar funções que controlassem o tamanho das fontes e a alternação entre modo claro e escuro.
-
-•	Organizei as tags style dos arquivos html para organizálos e padronizar suas tags, além de inserir as variáveis de cores e tamanhos.
-
-•	Utilizei a tag de input para criar um espaço para senha e um para um nome do usuário e criei um script interno de forma que o botão de enviar (tag button) só desse acesso ao site caso ambos os campos estivessem preenchidos, caso não estivessem gerava uma alerta através de um else na mesma função.
-
-•	Coloquei uma imagem na página de login.
-
-• Criei espaços com a tag textarea	para compor os 10 blocos de notas.
-
-•	Criei com o uso de tags form e inputs para criar um formulário de contato.
-
-•	Criei com as tags section e div um carrossel de imagens, e adicionei as próprias. 
-
-•	Usei das tags label, span e div para criar uma barra de pesquisa com cartões que contém a redação solicitada (e a escrevi com informações de diversos sites) além da sumarização.
-
-•	Usei a tag p para dissertar a respeito do site, seus detalhes e objetivos, e listar referências.
-
-•	Criei uma nota de rodapé de direitos reservados com a tag footer.
-
-•	Consertei as partes disfuncionais / indesejadas das tags style.
-
-•	Escrevi esta sumarização.
-
-• Adicionei persistência de dados às tags textarea por meio de scripts que se relacionam a cada bloco por meio de ids distintas.
-
-•	Lancei tudo no Github.
+1. **Estrutura inicial de arquivos:** Definição de 3 arquivos para a construção do projeto: 2 arquivos HTML (página principal do site e página de login) e 1 arquivo JavaScript para a integração de funcionalidades.
+2. **Navegação:** Devido à extensão da estrutura da página, foi fixada uma barra de navegação (navbar) no topo do site para servir como atalho entre as diferentes seções da interface, utilizando as tags `<a>` e `<section>`.
+3. **Identidade visual das seções:** Nomeação das seções com tags de título e subtítulo, personalizadas com as cores do Brasil.
+4. **Acessibilidade e temas:** Integração dos arquivos HTML com o JavaScript para criar funções de controle do tamanho das fontes e de alternância entre os modos claro e escuro.
+5. **Estilização e variáveis:** Organização das tags `<style>` nos arquivos HTML para padronizar os elementos e definir variáveis de cores e tamanhos.
+6. **Validação da página de login:** Criação dos campos de nome de usuário e senha com a tag `<input>`. Foi implementado um script interno vinculado ao botão de envio (`<button>`) para liberar o acesso ao site somente quando ambos os campos estiverem preenchidos; caso contrário, um alerta é exibido por meio de uma estrutura `else` na mesma função.
+7. **Mídia no login:** Adição de uma imagem na página de login.
+8. **Blocos de notas:** Criação de 10 blocos de notas utilizando a tag `<textarea>`.
+9. **Formulário de contato:** Implementação de um formulário de contato com as tags `<form>` e `<input>`.
+10. **Carrossel de imagens:** Construção de um carrossel de imagens utilizando as tags `<section>` e `<div>`, com a inserção das respectivas imagens.
+11. **Barra de pesquisa e cartões:** Desenvolvimento de uma barra de pesquisa com cartões utilizando as tags `<label>`, `<span>` e `<div>`. Os cartões contêm a redação solicitada (elaborada com informações de diversos sites) e esta sumarização.
+12. **Conteúdo textual e referências:** Uso da tag `<p>` para apresentar os detalhes e objetivos do site, além de listar as referências.
+13. **Rodapé:** Criação de uma nota de rodapé de direitos reservados utilizando a tag `<footer>`.
+14. **Ajustes de estilo:** Correção de trechos disfuncionais ou indesejados nas tags `<style>`.
+15. **Documentação:** Redação desta sumarização do projeto.
+16. **Persistência de dados:** Implementação de persistência de dados nas tags `<textarea>` por meio de scripts vinculados a cada bloco através de atributos `id` distintos.
+17. **Publicação:** Envio e publicação de todo o projeto no GitHub.
